@@ -127,14 +127,6 @@ Studied CPU architecture during military service, built my first RISC-V processo
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=T410N&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=T410N&layout=compact&hide_border=true)
-
----
-
 ## 📫 Contact
 
 * GitHub: [@T410N](https://github.com/T410N)
